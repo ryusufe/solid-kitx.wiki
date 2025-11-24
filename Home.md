@@ -5,15 +5,17 @@ Welcome to the documentation for `solid-kitx`, a lightweight and customizable no
 ## Table of Contents
 
 ### Getting Started
-- [Installation](./Installation)
-- [Basic Usage](./BasicUsage)
+- [Installation](../Getting-Started:-Installation)
+- [Basic Usage](../Getting-Started:-Basic-Usage)
 
 ### API Reference
-- [SolidKitx Component](./SolidKitx)
-- [Kit](./Kit)
-- [Type Definitions](./Types)
+- [SolidKitx Component](../Api:-SolidKitx)
+- [Configs](../Api:-Configs)
+- [Kit](../Api:-Kit)
+- [Type Definitions](../Api:-Types)
 
 ### Customization
-- [Custom Nodes](./CustomNodes)
-- [Toolbars](./Toolbars)
-- [Styling](./customization/Styling)
+- [Custom Nodes](../Customization:-Custom-Nodes)
+- [Native Components](../Customization:-Native-Components)
+- [Toolbars](../Customization:-Toolbars)
+- [Styling](./Customization:-Styling)
