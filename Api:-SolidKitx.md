@@ -12,12 +12,12 @@ The `<SolidKitx />` component is the main entry point for the library. It render
 | `onNodesChange` | `(nodes: NodeType[]) => void` | Callback fired when nodes have moved, resized, or updated. |
 | `onConnectionsChange` | `(connections: ConnectionType[]) => void` | Callback fired when connections have been created or updated. |
 | `onViewportChange` | `(vp: ViewPort) => void` | Callback fired when the user pans or zooms the canvas. |
-| `gridSize` | `number` | Size of the grid in pixels for snapping. Default is `30`. |
-| `components` | `ComponentsType` | A map of custom components (see [Custom Nodes](../customization/CustomNodes.md) and [Toolbars](../customization/Toolbars.md)). |
+| `components` | `ComponentsType` | A map of custom components (see [Custom Nodes](../Customization:-Custom-Nodes.md) and [Toolbars](../Customization:-Toolbars.md)). |
 | `width` | `number` | Optional width of the kit container. |
 | `height` | `number` | Optional height of the kit container. |
 | `class` | `string` | Optional CSS class for the kit container. |
-| `children` | `JSX.Element \| ((kit: Kit) => JSX.Element)` | Children to render inside the kit container. Can be a function receiving the `Kit` object. |
+| `children` | `JSX.Element \| ((kit: Kit) => JSX.Element)` | Children to render inside the kit container. Can be a function receiving the `Kit` object or a [Native Component](../Api:-Native-Components). |
+| `...configs` | `Configs` | Optional but recommended configurations see [Configs](../Api:-Configs.md). |
 
 ## Usage
 
@@ -29,10 +29,12 @@ The `<SolidKitx />` component is the main entry point for the library. It render
   onNodesChange={setNodes}
   onConnectionsChange={setConnections}
   onViewportChange={setViewport}
-  gridSize={20}
   components={{
     "my-custom-node": MyCustomNode,
     "node-toolbar": MyNodeToolbar,
   }}
+  gridSize={20}
+  defaultNode={...}
+  disable....
 />
 ```

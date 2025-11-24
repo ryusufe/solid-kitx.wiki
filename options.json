@@ -7,7 +7,17 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "Getting-Started:-Installation.md",
+      "Getting-Started:-Basic-Usage.md",
+      "Api:-Kit.md",
+      "Api:-Configs.md",
+      "Api:-SolidKitx.md",
+      "Api:-Types.md",
+      "Customization:-Custom-Nodes.md",
+      "Customization:-Native-Components.md",
+      "Customization:-Toolbars.md",
+      "Customization:-Styling.md"
     ]
   },
   "separator": ":-",
@@ -16,3 +26,4 @@
   "multilang": false,
   "menuOnly": true
 }
+
