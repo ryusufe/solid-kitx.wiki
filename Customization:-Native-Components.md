@@ -7,8 +7,8 @@ These components are **optional** and provide additional functionalities for enh
 
 ```tsx
 <SolidKitx
-  nodes={nodes()}
-  connections={connections()}
+  nodesStore={nodesStore}
+  connectionsStore={connectionsStore}
   viewport={viewport()}
   onNodesChange={setNodes}
   onConnectionsChange={setConnections}

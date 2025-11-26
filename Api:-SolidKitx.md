@@ -6,8 +6,8 @@ The `<SolidKitx />` component is the main entry point for the library. It render
 
 | Prop | Type | Description |
 |------|------|-------------|
-| `nodes` | `NodeType[]` | Array of nodes to render. |
-| `connections` | `ConnectionType[]` | Array of connections between nodes. |
+| `nodesStore` | `[get: NodeType[], set: SetStoreFunction<NodeType[]>]` | Store of nodes to render. |
+| `connectionsStore` | `[get: ConnectionsType[], set: SetStoreFunction<ConnectionsType[]>]` | Storeconnections between nodes. |
 | `viewport` | `ViewPort` | Current viewport state (x, y, zoom). |
 | `onNodesChange` | `(nodes: NodeType[]) => void` | Callback fired when nodes have moved, resized, or updated. |
 | `onConnectionsChange` | `(connections: ConnectionType[]) => void` | Callback fired when connections have been created or updated. |
@@ -23,8 +23,8 @@ The `<SolidKitx />` component is the main entry point for the library. It render
 
 ```tsx
 <SolidKitx
-  nodes={nodes()}
-  connections={connections()}
+  nodesStore={nodesStore}
+  connectionsStore={connectionsStore}
   viewport={viewport()}
   onNodesChange={setNodes}
   onConnectionsChange={setConnections}

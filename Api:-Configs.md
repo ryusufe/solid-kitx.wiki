@@ -17,6 +17,7 @@ The `Configs` interface allows you to customize various behaviors and constraint
     maxNodeHeight?: number;
 
     defaultNode?: Partial<NodeType>;
+    disableNodeAnchors?: boolean;
 
     disableAnchorConnectionCreation?: boolean;
 
@@ -58,9 +59,10 @@ The `Configs` interface allows you to customize various behaviors and constraint
 
 ## Node Creation
 
-| Property      | Type                | Description                                 |
-| ------------- | ------------------- | ------------------------------------------- |
-| `defaultNode` | `Partial<NodeType>` | Default properties for newly created nodes. |
+| Property             | Type                | Description                                 |
+| -------------------- | ------------------- | ------------------------------------------- |
+| `defaultNode`        | `Partial<NodeType>` | Default properties for newly created nodes. |
+| `disableNodeAnchors` | `boolean`           | Disables the creation of edge anchors.      |
 
 ---
 
