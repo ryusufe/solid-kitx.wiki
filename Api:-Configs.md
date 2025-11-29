@@ -4,6 +4,8 @@ The `Configs` interface allows you to customize various behaviors and constraint
 
 ```ts
     disableZoom?: boolean;
+    disableHorizontalPan?: boolean;
+    disableVerticalPan?: boolean;
     minZoom?: number;
     maxZoom?: number;
 
@@ -22,6 +24,7 @@ The `Configs` interface allows you to customize various behaviors and constraint
     disableAnchorConnectionCreation?: boolean;
 
     disableKeyboardShortcuts?: boolean;
+
 ```
 
 ---
@@ -31,6 +34,8 @@ The `Configs` interface allows you to customize various behaviors and constraint
 | Property      | Type      | Description                     |
 | ------------- | --------- | ------------------------------- |
 | `disableZoom` | `boolean` | Disables zooming on the canvas. |
+| `disableVerticalPan` | `boolean` | Disables vertical movement. |
+| `disableHorizontalPan` | `boolean` | Disables horizontal movement. |
 | `minZoom`     | `number`  | Minimum zoom level allowed.     |
 | `maxZoom`     | `number`  | Maximum zoom level allowed.     |
 

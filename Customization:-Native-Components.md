@@ -9,7 +9,7 @@ These components are **optional** and provide additional functionalities for enh
 <SolidKitx
   nodesStore={nodesStore}
   connectionsStore={connectionsStore}
-  viewport={viewport()}
+  viewportSignal={viewportSignal}
   onNodesChange={setNodes}
   onConnectionsChange={setConnections}
   onViewportChange={setViewport}

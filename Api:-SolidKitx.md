@@ -8,7 +8,7 @@ The `<SolidKitx />` component is the main entry point for the library. It render
 |------|------|-------------|
 | `nodesStore` | `[get: NodeType[], set: SetStoreFunction<NodeType[]>]` | Store of nodes to render. |
 | `connectionsStore` | `[get: ConnectionsType[], set: SetStoreFunction<ConnectionsType[]>]` | Storeconnections between nodes. |
-| `viewport` | `ViewPort` | Current viewport state (x, y, zoom). |
+| `viewportSignal` | `[get:Accessor<ViewPort>, set:Setter<ViewPort>]` | viewport signal (x, y, zoom). |
 | `onNodesChange` | `(nodes: NodeType[]) => void` | Callback fired when nodes have moved, resized, or updated. |
 | `onConnectionsChange` | `(connections: ConnectionType[]) => void` | Callback fired when connections have been created or updated. |
 | `onViewportChange` | `(vp: ViewPort) => void` | Callback fired when the user pans or zooms the canvas. |
@@ -25,7 +25,7 @@ The `<SolidKitx />` component is the main entry point for the library. It render
 <SolidKitx
   nodesStore={nodesStore}
   connectionsStore={connectionsStore}
-  viewport={viewport()}
+  viewportSignal={viewportSignal}
   onNodesChange={setNodes}
   onConnectionsChange={setConnections}
   onViewportChange={setViewport}

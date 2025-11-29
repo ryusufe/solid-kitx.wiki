@@ -3,7 +3,7 @@
 Here is a simple example of how to use `SolidKitx` in your application.
 
 ```tsx
-import { createSignal, Component } from "solid-js";
+import { createStore, Component } from "solid-js";
 import { SolidKitx, ConnectionType, NodeType, ViewPort } from "solid-kitx";
 import "solid-kitx/index.css";
 
@@ -41,18 +41,21 @@ const App: Component = () => {
   const onConnectionsChange = () => {
         // save in db
   }
+  const onViewportChange = () => {
+        //
+  }
 
-  const [viewport, setViewport] = createSignal<ViewPort>({ x: 0, y: 0, zoom: 1 });
+  const viewportSignal = createSignal<ViewPort>({ x: 0, y: 0, zoom: 1 });
 
   return (
     <div style={{ width: "100vw", height: "100vh" }}>
       <SolidKitx
         nodesStore={nodesStore}
         connectionsStore={connectionsStore}
-        viewport={viewport()}
-        onNodesChange={setNodes}
-        onConnectionsChange={setConnections}
-        onViewportChange={setViewport}
+        viewportSignal={viewportSignal}
+        onNodesChange={onNodesChange}
+        onConnectionsChange={onConnectionsChange}
+        onViewportChange={onViewportChange}
       />
     </div>
   );
@@ -63,7 +66,7 @@ export default App;
 
 ## Key Concepts
 
-1.  **Nodes**: Array of objects defining the position and data of each node.
-2.  **Connections**: Array of objects defining the links between nodes.
-3.  **Viewport**: State for panning and zooming (x, y, zoom).
+1.  **NodesStore**: Array of objects defining the position and data of each node.
+2.  **ConnectionsStore**: Array of objects defining the links between nodes.
+3.  **ViewportSignal**: State for panning and zooming (x, y, zoom).
 4.  **Event Handlers**: Callbacks to update the state when the kit changes.
